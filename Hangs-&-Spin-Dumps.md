@@ -18,7 +18,7 @@ Verify that macOS thinks the application has hung by opening the Force Quit Appl
 
 <img width="450" height="425" alt="Screenshot 2025-08-07 at 8 25 42 AM" src="https://github.com/user-attachments/assets/f0b71ba8-1f21-451d-95ef-8121761055bd" />
 
-Force quit the app, a `.hang` report. The `.hang` report will contain a `Heaviest stack for the main thread of the target process` which is what we're interested in. The hang report can be found in `/Library/Logs/DiagnosticReports`. The following is a trimmed version of what this report will look like.
+Force quit the app and choose `Report` to generate a `.hang` report. The hang report will contain a `Heaviest stack for the main thread of the target process` which is what we're interested in. The hang report can be found in `/Library/Logs/DiagnosticReports`. The following is a trimmed version of what this report will look like.
 
 ```
 Date/Time:        2025-08-07 08:16:17.005 -0400
